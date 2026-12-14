@@ -1,0 +1,10 @@
+Dec 14 22:24:36 DESKTOP-434F4TK systemd[1]: Stopping nginx.service - A high performance web server and a reverse proxy server...
+Dec 14 22:24:36 DESKTOP-434F4TK systemd[1]: nginx.service: Deactivated successfully.
+Dec 14 22:24:36 DESKTOP-434F4TK systemd[1]: Stopped nginx.service - A high performance web server and a reverse proxy server.
+Dec 14 22:24:36 DESKTOP-434F4TK systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 14 22:24:36 DESKTOP-434F4TK systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+::1 - - [14/Dec/2026:22:27:49 +0300] "GET / HTTP/1.1" 200 236 "-" "curl/8.18.0"
+::1 - - [14/Dec/2026:22:28:22 +0300] "GET / HTTP/1.1" 200 215 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+::1 - - [14/Dec/2026:22:28:22 +0300] "GET /favicon.ico HTTP/1.1" 404 197 "http://localhost:8056/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+::1 - - [14/Dec/2026:22:29:34 +0300] "GET / HTTP/1.1" 200 236 "-" "curl/8.18.0"
+::1 - - [14/Dec/2026:22:38:31 +0300] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.18.0"
