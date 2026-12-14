@@ -1,0 +1,9 @@
+* * * * * /home/begum/kulup-sunucu/duyuru.sh
+<!DOCTYPE html>
+<html lang="tr">
+<head><meta charset="UTF-8"><title>Kulüp Sunucusu</title></head>
+<body>
+  <h1>BSAT Kulüp Duyuru Panosu</h1>
+  <p>Sunucu aktif! Son güncelleme: <strong>2026-12-14 22:29:01</strong></p>
+</body>
+</html>
