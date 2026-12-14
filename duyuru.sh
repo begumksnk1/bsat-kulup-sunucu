@@ -1,12 +1,13 @@
 #!/bin/bash
-TARIH=$(date "+%Y-%m-%d %H:%M:%S")
-cat << HTML > /srv/kulup/index.html
-<!DOCTYPE html>
-<html lang="tr">
-<head><meta charset="UTF-8"><title>Kulüp Sunucusu</title></head>
-<body>
-  <h1>BSAT Kulüp Duyuru Panosu</h1>
-  <p>Sunucu aktif! Son güncelleme: <strong>$TARIH</strong></p>
-</body>
-</html>
-HTML
+# duyuru.sh duyurular.txt dosyasından kulübün sayfasını üretir
+KAYNAK="$HOME/kulup-sunucu/duyurular.txt"
+SAYFA="/srv/kulup/index.html"
+SAYI=$(cat "$KAYNAK" | wc -l)
+ZAMAN=$(date "+%Y-%m-%d %H:%M:%S")
+echo "<html><head><meta charset='utf-8'><title>Bilişim Kulübü</title></head><body>" > "$SAYFA"
+echo "<h1>Bilişim Kulübü Duyuruları</h1>" >> "$SAYFA"
+echo "<p>Son güncelleme: $ZAMAN $SAYI duyuru</p><ul>" >> "$SAYFA"
+while read -r SATIR; do
+  echo "<li>$SATIR</li>" >> "$SAYFA"
+done < "$KAYNAK"
+echo "</ul></body></html>" >> "$SAYFA"
